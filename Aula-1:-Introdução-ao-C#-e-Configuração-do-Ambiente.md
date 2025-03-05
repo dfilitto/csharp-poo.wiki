@@ -12,7 +12,12 @@ C# (pronunciado "C Sharp") é uma linguagem de programação moderna, orientada 
 ---
 
 ## **2. Instalando o Ambiente de Desenvolvimento**
-Para programar em C#, precisamos de um ambiente adequado. Vamos instalar as ferramentas necessárias.
+
+Olá, pessoal! Tudo bem?
+
+Para programar em C#, precisamos de um ambiente adequado. Vamos instalar as ferramentas necessárias. Eu, particularmente, gosto de utilizar o Visual Studio, pois é uma ferramenta mais completa. Ou seja, basta instalar e usar, sem a necessidade de adicionar vários plugins para ativar funcionalidades extras. No entanto, o Visual Studio Code é uma opção mais leve e permite uma incrível personalização, tornando-se altamente adaptável.
+
+Que tal experimentar? Instale os dois e descubra qual você prefere!
 
 ### **2.1. Instalando o Visual Studio**
 O Visual Studio é um dos IDEs mais completos para desenvolvimento em C#.
@@ -31,16 +36,20 @@ O Visual Studio Code (VS Code) é um editor de código leve e poderoso.
    - Vá até **Extensions (Ctrl + Shift + X)**.
    - Busque por **C#** e clique em **Instalar**.
 
+Um detalhe: não se esqueça de reiniciar o sistema operacional. Sempre é recomendável fazer isso... a menos que você seja um mago dos computadores e use Linux. 😉
+
+Após reiniciar o sistema operacional abra o terminal (Cmd ou PowerShell) e digite: dotnet --version
+
+Se tudo estiver correto, a versão instalada será exibida. Caso contrário, instale o .NET SDK para poder criar seus programas em C#.
+
 ### **2.3. Instalando o .NET SDK**
 Para compilar e executar programas em C#, precisamos do .NET SDK.
 
 1. Acesse: [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
 2. Baixe e instale a versão mais recente do .NET SDK.
-3. Para verificar a instalação, abra o terminal (Cmd ou PowerShell) e digite:
-   ```sh
-   dotnet --version
-   ```
-   Se tudo estiver certo, será exibida a versão instalada.
+3. Para verificar a instalação, abra o terminal (Cmd ou PowerShell) e digite: dotnet --version
+
+Se tudo estiver certo, será exibida a versão instalada.
 
 ---
 
